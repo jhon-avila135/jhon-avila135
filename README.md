@@ -19,6 +19,8 @@ Jira issue, lives on its own branch and lands through a reviewed pull request wi
 
 I am looking for a **backend internship or part-time junior role**, remote or in Quito.
 
+I also build **AI assistants for WhatsApp** for small businesses: [see the service](https://jhon-avila135.github.io/asistentes-whatsapp/).
+
 ## Featured projects
 
 | Project | What it is | Stack |
