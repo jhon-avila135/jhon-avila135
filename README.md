@@ -1,46 +1,45 @@
-# Hi! I'm Jhon Avila 👋
+<h1 align="center">Jhon Avila Toala</h1>
 
-🎓 7th-semester Information Systems Engineering student (UCE) | 📍 Quito, Ecuador
+<p align="center">
+  <b>Junior Backend Developer</b> · Java &amp; Spring Boot · Docker · AWS<br>
+  Information Systems Engineering student at Universidad Central del Ecuador · Quito, Ecuador (GMT-5)
+</p>
 
-I am passionate about backend development, data analysis, and network infrastructure. I love building scalable solutions, from web applications to real-time telemetry analysis scripts.
-
-### 🛠️ Technologies & Tools
-
-**Languages & Backend:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-**Databases:**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-
-**Networking & Infrastructure:**
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apache-tomcat&logoColor=black)
+<p align="center">
+  <a href="https://www.linkedin.com/in/jhonavilat135/"><img src="https://img.shields.io/badge/LinkedIn-jhonavilat135-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:jaavilat@uce.edu.ec"><img src="https://img.shields.io/badge/Email-jaavilat%40uce.edu.ec-1f4e79?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-internships_%26_part--time_roles-2ea44f?style=flat-square" alt="Open to internships and part-time roles">
+</p>
 
 ---
 
-### 📊 GitHub Stats
+I build backend services in Java and Spring Boot and take them all the way to production: Docker images,
+CI pipelines in GitHub Actions and deployments on AWS. I work the way teams do: every change starts as a
+Jira issue, lives on its own branch and lands through a reviewed pull request with Conventional Commits.
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jhon-avila135&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&icon_color=58A6FF&title_color=58A6FF" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhon-avila135&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&text_color=C9D1D9&title_color=58A6FF" />
-</div>
+I am looking for a **backend internship or part-time junior role**, remote or in Quito.
 
----
+## Featured projects
 
-### 🚀 About Me
-* 🔭 Currently building robust web systems and exploring microservices architecture.
-* 📈 Experience in multivariate data analysis (K-Means, Ward.D2).
-* 🏎️ Developed scripts to process simulator telemetry data via UDP sockets.
+| Project | What it is | Stack |
+|---|---|---|
+| [**Product Catalog Platform**](https://github.com/jhon-avila135/web-programming-projects) | Two Spring Boot services with a REST API, run with Docker Compose behind an Nginx gateway, tested in CI and deployed to AWS EC2 behind a load balancer defined in CloudFormation. | Spring Boot · PostgreSQL · Docker · Nginx · GitHub Actions · AWS |
+| [**FICA Asset Management System**](https://github.com/jhon-avila135/technical-equipment-management-system) | Tracks the faculty's technical equipment: custodians, insurance, preventive and corrective maintenance, full history per asset and role-based access. | Java 17 · Spring Boot · Thymeleaf · PostgreSQL |
+| [**Git Workflow Research Site**](https://github.com/jhon-avila135/versionamiento-web) | Team project comparing GitHub and GitLab: protected branches, CI on both platforms, automatic mirroring and dual deploys to Cloudflare Pages. | JavaScript · Vite · GitHub Actions · GitLab CI |
+| [**F1 Telemetry Academy**](https://github.com/jhon-avila135/F1-Telemetry-Academy) | Reads live telemetry from the Assetto Corsa simulator, scores braking and throttle use per corner and shows the results on a web dashboard. | Python · shared memory · Chart.js |
+| [**Age Detection System**](https://github.com/jhon-avila135/Age-Detection-System) | Real-time age estimation from a webcam with OpenCV face detection and a CNN trained on UTKFace. | Python · OpenCV · TensorFlow |
 
----
+## Tools I use
 
-### 📌 Featured Projects
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,postgres,mongodb,docker,nginx,aws,githubactions,gitlab,linux,maven,git&perline=14" alt="Java, Spring, Python, JavaScript, PostgreSQL, MongoDB, Docker, Nginx, AWS, GitHub Actions, GitLab, Linux, Maven, Git">
+</p>
 
-* **[web-programming-projects](https://github.com/jhon-avila135/web-programming-projects)**: monorepo for my Web Programming course. Spring Boot, PostgreSQL, Docker, an Nginx gateway, CI/CD with GitHub Actions, and AWS deployment behind a load balancer.
-* **[scraping-instagram-profile_V3Benford](https://github.com/jhon-avila135/scraping-instagram-profile_V3Benford)**: Instagram profile analyzer that uses Benford's law to spot bots and fake accounts.
+- **Backend:** Java, Spring Boot, Spring Data JPA, REST APIs, Thymeleaf, Maven, Python, Flask
+- **Data:** PostgreSQL, MongoDB, K-Means and hierarchical clustering in Python
+- **DevOps &amp; Cloud:** Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI, AWS (EC2, Application Load Balancer, CloudFormation)
+- **Workflow:** Jira, Scrum, pull requests and code review, Conventional Commits
+
+## Right now
+
+- Designing a real-time auctions platform with my university team: Spring Boot API, React web app, Jira sprints.
