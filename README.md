@@ -13,7 +13,7 @@
 
 ---
 
-I build backend services in Java and Spring Boot and take them all the way to production: Docker images,
+I build backend services and AI-powered tools (Java, Spring Boot, Python, Claude API) and take them all the way to production: Docker images,
 CI pipelines in GitHub Actions and deployments on AWS. I work the way teams do: every change starts as a
 Jira issue, lives on its own branch and lands through a reviewed pull request with Conventional Commits.
 
@@ -23,6 +23,7 @@ I am looking for a **backend internship or part-time junior role**, remote or in
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Restaurant AI Assistant**](https://github.com/jhon-avila135/restaurant-ai-assistant) | AI chatbot that answers customer questions and takes pickup orders. Claude decides which tools to call; the backend owns the menu, prices and orders. Free demo mode, 40 tests, Docker and CI. | Python · Claude API (tool use) · FastAPI · SQLite · Docker |
 | [**Product Catalog Platform**](https://github.com/jhon-avila135/web-programming-projects) | Two Spring Boot services with a REST API, run with Docker Compose behind an Nginx gateway, tested in CI and deployed to AWS EC2 behind a load balancer defined in CloudFormation. | Spring Boot · PostgreSQL · Docker · Nginx · GitHub Actions · AWS |
 | [**FICA Asset Management System**](https://github.com/jhon-avila135/technical-equipment-management-system) | Tracks the faculty's technical equipment: custodians, insurance, preventive and corrective maintenance, full history per asset and role-based access. | Java 17 · Spring Boot · Thymeleaf · PostgreSQL |
 | [**Git Workflow Research Site**](https://github.com/jhon-avila135/versionamiento-web) | Team project comparing GitHub and GitLab: protected branches, CI on both platforms, automatic mirroring and dual deploys to Cloudflare Pages. | JavaScript · Vite · GitHub Actions · GitLab CI |
@@ -35,7 +36,8 @@ I am looking for a **backend internship or part-time junior role**, remote or in
   <img src="https://skillicons.dev/icons?i=java,spring,python,js,postgres,mongodb,docker,nginx,aws,githubactions,gitlab,linux,maven,git&perline=14" alt="Java, Spring, Python, JavaScript, PostgreSQL, MongoDB, Docker, Nginx, AWS, GitHub Actions, GitLab, Linux, Maven, Git">
 </p>
 
-- **Backend:** Java, Spring Boot, Spring Data JPA, REST APIs, Thymeleaf, Maven, Python, Flask
+- **AI:** Claude API with tool use, prompt design, AI chat assistants
+- **Backend:** Python, FastAPI, Java, Spring Boot, Spring Data JPA, REST APIs, Thymeleaf, Maven, Flask
 - **Data:** PostgreSQL, MongoDB, K-Means and hierarchical clustering in Python
 - **DevOps &amp; Cloud:** Docker, Docker Compose, Nginx, GitHub Actions, GitLab CI, AWS (EC2, Application Load Balancer, CloudFormation)
 - **Workflow:** Jira, Scrum, pull requests and code review, Conventional Commits
